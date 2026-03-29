@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бродяга - Магазин игр</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #fdfdfd;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .main-logo {
+            max-height: 400px; /* Уменьшил высоту, чтобы логотип не был слишком большим */
+            width: 50;;
+            margin-top: 30px;
+            margin-bottom: 50px;
+        }
+
+        .main-content-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            max-width: 1000px;
+            width: 100%;
+        }
+        
+        .description {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            font-weight: 700;
+            line-height: 1.6;
+            color: #2c3e50;
+            text-align: left;
+            border-left: 5px solid #d32f2f; 
+            padding-left: 25px;
+            max-width: 600px;
+        }
+        
+        .cta-button {
+            padding: 20px 40px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 20px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .animate-bounce {
+            animation: bounce 2s infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Логотип, загруженный в интернет -->
+    <img src="https://imgfy.ru/ib/DiYYkmPazDsYJsX_1774790835.webp" alt="Логотип Бродяга" class="main-logo"> 
+
+
+    <div class="main-content-wrapper">
+        <div class="description">
+            <p>Твоя игровая библиотека растет, а кошелек — нет! 💸</p>
+            <p>Забудь про «недоступно в вашем регионе». В <strong>Бродяга</strong> ты найдешь всё: от жарких шутеров и эпических RPG до стратегий, в которых можно зависнуть на сотни часов.</p>
+            <p>Мы знаем, что ожидание игры — это пытка, поэтому наши ключи отправляются к тебе в ту же секунду, когда звенит уведомление об оплате.</p>
+        </div>
+        
+        <a href="https://imgfy.ru/ib/kaK8IPuoFJLYNrx_1774791376.webp" target="_blank" class="cta-button animate-bounce">
+            Получить бесплатный ключ
+        </a>
+    </div>
+
+</body>
+</html>
